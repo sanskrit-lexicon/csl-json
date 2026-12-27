@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+type: dataset
+title: "csl-json: Cologne Digital Sanskrit Lexicon dictionaries in JSON"
+message: "If you use this dataset, please cite it using these metadata."
+authors:
+  - name: "Cologne Digital Sanskrit Lexicon project contributors"
+    website: https://www.sanskrit-lexicon.uni-koeln.de/
+license: CC-BY-SA-4.0
+repository-code: https://github.com/sanskrit-lexicon/csl-json
+keywords:
+  - sanskrit
+  - dictionary
+  - json
+  - cologne-digital-sanskrit-lexicon
